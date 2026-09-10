@@ -68,14 +68,14 @@
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
         <!-- build versions -->
-        <java.version>25</java.version>
+        <java.version>26</java.version>
         <maven.version>3.9.16</maven.version>
         <maven.compiler.release>${java.version}</maven.compiler.release>
         <maven.compiler.source>${java.version}</maven.compiler.source>
         <maven.compiler.target>${java.version}</maven.compiler.target>
 
         <!-- Test execution -->
-        <maven.test.version>3.5.4</maven.test.version>
+        <maven.test.version>3.6.0</maven.test.version>
 <!--        <test.args>-->
 <!--            -XX:+EnableDynamicAgentLoading-->
 <!--            -Dfile.encoding=${project.build.sourceEncoding}-->
@@ -90,7 +90,7 @@
         <jacoco.coverage>0.85</jacoco.coverage>
 
         <!-- plugin versions -->
-        <jacoco.version>0.8.14</jacoco.version>
+        <jacoco.version>0.8.15</jacoco.version>
         <maven-enforcer-plugin.version>3.6.3</maven-enforcer-plugin.version>
 
         <!-- sonar cloud -->
@@ -155,7 +155,7 @@
                 <plugin>
                     <groupId>org.apache.maven.plugins</groupId>
                     <artifactId>maven-compiler-plugin</artifactId>
-                    <version>3.15.0</version>
+                    <version>3.16.0</version>
                     <configuration>
                         <release>${maven.compiler.release}</release>
                         <verbose>${verbose}</verbose>
@@ -313,7 +313,7 @@
                 <plugin>
                     <groupId>org.codehaus.mojo</groupId>
                     <artifactId>flatten-maven-plugin</artifactId>
-                    <version>1.7.3</version>
+                    <version>1.8.0</version>
                     <executions>
                         <execution>
                             <id>flatten</id>
@@ -390,7 +390,7 @@
                     <plugin>
                         <groupId>org.sonarsource.scanner.maven</groupId>
                         <artifactId>sonar-maven-plugin</artifactId>
-                        <version>5.7.0.6970</version>
+                        <version>5.8.0.7211</version>
                     </plugin>
                 </plugins>
             </build>
@@ -637,7 +637,7 @@
                     <plugin>
                         <groupId>org.sonatype.central</groupId>
                         <artifactId>central-publishing-maven-plugin</artifactId>
-                        <version>0.10.0</version>
+                        <version>0.11.0</version>
                         <extensions>true</extensions>
                         <configuration>
                             <autoPublish>false</autoPublish>
@@ -686,7 +686,7 @@
             <dependency>
                 <groupId>net.bytebuddy</groupId>
                 <artifactId>byte-buddy</artifactId>
-                <version>1.18.5</version>
+                <version>1.18.13</version>
             </dependency>
         </dependencies>
     </dependencyManagement>
